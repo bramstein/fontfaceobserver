@@ -75,7 +75,7 @@ module.exports = function (grunt) {
     },
     concat: {
       options: {
-        banner: '/* Font Face Observer v<%= pkg.version %> - © Bram Stein. License: BSD-3-Clause */'
+        banner: '/* Font Face Observer v<%= pkg.version %> - © Bram Stein. License: BSD-2-Clause */'
       },
       dist_promises: {
         src: ['node_modules/promis/promise.js', 'build/fontfaceobserver.js'],
