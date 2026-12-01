@@ -5,7 +5,7 @@
   "authors": [
     "Bram Stein <b.l.stein@gmail.com> (http://www.bramstein.com/)"
   ],
-  "license": "BSD-3-Clause",
+  "license": "BSD-2-Clause",
   "keywords": [
     "fontloader",
     "fonts",
